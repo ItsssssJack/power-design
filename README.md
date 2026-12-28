@@ -100,6 +100,10 @@ A slide is a fixed frame. A page is a fluid, interactive, indexable *system* —
 
 ## Install
 
+Want to try the workflow before installing locally? You can [generate an on-brand slide deck or website in your browser](https://socialistic.ai/en/skill/power-design-63cb43?utm_source=github&utm_medium=readme&utm_campaign=20261221-design-skills&utm_content=hyperlink) using any of the 72 pre-built brand systems (no Claude Code setup or Firecrawl key required).
+
+To run locally in Claude Code:
+
 ```bash
 git clone https://github.com/ItsssssJack/power-design ~/.claude/skills/power-design
 ```
